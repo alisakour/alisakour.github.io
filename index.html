@@ -7,38 +7,53 @@
   <!-- SEO Meta Tags for Google Indexing -->
   <title>Ali Sakour | AI & Deep Learning Researcher</title>
   <meta name="description" content="Ali Sakour (علي صقور) is an AI researcher focusing on Model Compression, Sub-4-bit Quantization, Neural Cellular Automata, and NLP. Department of Computer & Automatic Control Engineering, Latakia University.">
-  <meta name="keywords" content="Ali Sakour,علي صقور, باحث ذكاء اصطناعي, AI Researcher, Deep Learning, Model Quantization, S-DPQ, Neural Cellular Automata, Latakia University, Tishreen University, NLP, MOVE Hackathon, AlphaNet">
+  <meta name="keywords" content="Ali Sakour, علي صقور, باحث ذكاء اصطناعي, AI Researcher, Deep Learning, Model Quantization, S-DPQ, Neural Cellular Automata, Latakia University, Tishreen University, NLP, MOVE Hackathon, AlphaNet">
   <meta name="author" content="Ali Sakour">
+
+  <!-- Canonical & Multilingual Hreflang Tags -->
+  <link rel="canonical" href="https://alisakour.github.io/">
+  <link rel="alternate" hreflang="en" href="https://alisakour.github.io/">
+  <link rel="alternate" hreflang="ar" href="https://alisakour.github.io/ar.html">
+  <link rel="alternate" hreflang="x-default" href="https://alisakour.github.io/">
   
   <!-- OpenGraph Meta Tags for Social Media Sharing -->
   <meta property="og:title" content="Ali Sakour | AI Researcher">
   <meta property="og:description" content="Personal academic website of Ali Sakour. Research on efficient deep learning, PTQ, and generative morphogenetic systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://alisakour.github.io/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_SY">
 
   <!-- Google Fonts & Font Awesome Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- كود البيانات المنظمة للتعريف بهويتك بعدة لغات -->
+
+  <!-- Structured Data (Entity linking between English & Arabic) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://alisakour.github.io/#person",
     "name": "Ali Sakour",
-    "alternateName": "علي صقور",
+    "alternateName": ["علي صقور", "علي حسين صقور"],
     "jobTitle": "AI & Deep Learning Researcher",
     "affiliation": {
       "@type": "CollegeOrUniversity",
       "name": "Latakia University (Tishreen University)"
     },
     "award": "1st Place Winner, MOVE Hackathon: Trust in Digital Contracting (2026)",
-    "url": "https://alisakour.github.io/"
+    "url": "https://alisakour.github.io/",
+    "sameAs": [
+      "https://github.com/alisakour",
+      "https://openreview.net/profile?id=~Ali_Sakour1",
+      "https://orcid.org/0009-0000-1627-1356"
+    ]
   }
   </script>
+
   <style>
-    
     :root {
       --bg-color: #fafbfc;
       --card-bg: #ffffff;
@@ -61,12 +76,54 @@
       background-color: var(--bg-color);
       color: var(--text-main);
       line-height: 1.65;
-      padding: 40px 20px;
+      padding: 24px 20px 40px;
     }
 
     .container {
       max-width: 900px;
       margin: 0 auto;
+    }
+
+    /* Top Language Switcher Bar */
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 24px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 999px;
+      padding: 3px;
+      font-size: 0.82rem;
+    }
+
+    .lang-switch span,
+    .lang-switch a {
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .lang-switch .lang-active {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lang-switch a {
+      color: var(--text-muted);
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+    }
+
+    .lang-switch a:hover {
+      color: var(--accent);
+      background-color: #eff6ff;
     }
 
     /* Header Profile Section */
@@ -143,7 +200,7 @@
     }
 
     .vector-box.quantized {
-      color: #059669; /* أخضر زمردي يدل على اكتمال التكميم */
+      color: #059669;
       font-weight: 600;
     }
 
@@ -165,6 +222,18 @@
       color: #111827;
       letter-spacing: -0.025em;
       margin-bottom: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .profile-alt-name {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #6b7280;
+      letter-spacing: 0;
     }
 
     .profile-subtitle {
@@ -316,7 +385,7 @@
     .pub-venue {
       font-size: 0.88rem;
       font-weight: 500;
-      color: #059669; /* Emerald accent */
+      color: #059669;
       margin-bottom: 12px;
     }
 
@@ -444,10 +513,21 @@
 
   <div class="container">
 
+    <!-- Language Switcher -->
+    <nav class="top-bar" aria-label="Language switcher">
+      <div class="lang-switch">
+        <span class="lang-active" aria-current="page">EN</span>
+        <a href="ar.html" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </nav>
+
     <!-- Header / About Section -->
     <header class="profile-section">
       <div class="profile-text">
-        <h1 class="profile-title">Ali Sakour</h1>
+        <h1 class="profile-title">
+          Ali Sakour
+          <span class="profile-alt-name" lang="ar" dir="rtl">علي صقور</span>
+        </h1>
         <div class="profile-subtitle">AI & Deep Learning Researcher</div>
         <div class="academic-kernel" id="kernel">
           <!-- Modern NLP Representation -->
@@ -476,23 +556,22 @@
         <!-- Social & Academic Badges -->
         <div class="links-bar">
           <a href="mailto:alisakour78@gmail.com" class="btn-link"><i class="fa-solid fa-envelope"></i> Email</a>
-          <a href="https://github.com/alisakour" target="_blank" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a>
-          <a href="https://arxiv.org/search/cs?searchtype=author&query=Sakour,+A" target="_blank" class="btn-link"><i class="fa-solid fa-book-open"></i> arXiv</a>
-          <a href="https://openreview.net/profile?id=~Ali_Sakour1" target="_blank" class="btn-link"><i class="fa-solid fa-feather-pointed"></i> OpenReview</a>
-          <a href="https://orcid.org/0009-0000-1627-1356" target="_blank" class="btn-link"><i class="fa-brands fa-orcid"></i> ORCID</a>
+          <a href="https://github.com/alisakour" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://arxiv.org/search/cs?searchtype=author&query=Sakour,+A" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-book-open"></i> arXiv</a>
+          <a href="https://openreview.net/profile?id=~Ali_Sakour1" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-feather-pointed"></i> OpenReview</a>
+          <a href="https://orcid.org/0009-0000-1627-1356" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-brands fa-orcid"></i> ORCID</a>
         </div>
       </div>
 
       <!-- Profile Avatar -->
       <div class="profile-photo-wrapper">
-        <!-- ضع صورتك الشخصية في نفس المجلد وسمها avatar.jpg -->
-        <img src="avatar.jpg" alt="Ali Sakour" class="profile-photo" onerror="this.src='https://ui-avatars.com/api/?name=Ali+Sakour&size=200&background=2563eb&color=fff&bold=true'">
+        <img src="avatar.jpg" alt="Ali Sakour — علي صقور" class="profile-photo" onerror="this.src='https://ui-avatars.com/api/?name=Ali+Sakour&size=200&background=2563eb&color=fff&bold=true'">
       </div>
     </header>
 
     <!-- Research Interests -->
     <section>
-      <h2 class="section-heading"><i class="fa-solid fa-compass text-blue-500"></i> Research Interests</h2>
+      <h2 class="section-heading"><i class="fa-solid fa-compass"></i> Research Interests</h2>
       <div class="tags-container">
         <span class="tag"><i class="fa-solid fa-microchip"></i> Model Quantization & PTQ</span>
         <span class="tag"><i class="fa-solid fa-compress"></i> Data-Free Ternary Weights</span>
@@ -520,10 +599,10 @@
           Introduced Spatial-Directional Preserving Quantization (S-DPQ), a data-free ternary quantization scheme that aligns weight block geometry through joint cosine similarity and Frobenius norm matching, reinforced with salient channel protection for transformer models.
         </p>
         <div class="pub-actions">
-          <a href="https://neurips.cc/virtual/2026/loc/paris/156930" target="_blank" class="action-btn">
+          <a href="https://neurips.cc/virtual/2026/loc/paris/156930" target="_blank" rel="noopener noreferrer" class="action-btn">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> NeurIPS 2026
           </a>
-          <a href="https://github.com/alisakour/S-DPQ" target="_blank" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="https://github.com/alisakour/S-DPQ" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
         </div>
         <details class="bibtex-details">
           <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
@@ -549,8 +628,8 @@
           Proposed a conditional Neural Cellular Automata (c-NCA) framework demonstrating structural digit formation from a single localized seed, bridging biologically inspired self-organization with discrete structural generative modeling.
         </p>
         <div class="pub-actions">
-          <a href="https://arxiv.org/abs/2512.08360" target="_blank" class="action-btn"><i class="fa-solid fa-file-pdf"></i> arXiv</a>
-          <a href="https://github.com/alisakour/Conditional-NCA-Digits" target="_blank" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="https://arxiv.org/abs/2512.08360" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-solid fa-file-pdf"></i> arXiv</a>
+          <a href="https://github.com/alisakour/Conditional-NCA-Digits" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
         </div>
         <details class="bibtex-details">
           <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
@@ -576,8 +655,8 @@
           Augmented high-dimensional HAL co-occurrence representations using Truncated SVD and a learnable temperature-scaled additive attention pooling mechanism, yielding marked improvements in sentiment classification and interpretability over standard mean pooling.
         </p>
         <div class="pub-actions">
-          <a href="https://arxiv.org/abs/2603.20149" target="_blank" class="action-btn"><i class="fa-solid fa-file-pdf"></i> arXiv</a>
-          <a href="https://github.com/alisakour/HAL-Attention-Pooling" target="_blank" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="https://arxiv.org/abs/2603.20149" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-solid fa-file-pdf"></i> arXiv</a>
+          <a href="https://github.com/alisakour/HAL-Attention-Pooling" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
         </div>
         <details class="bibtex-details">
           <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
@@ -626,13 +705,12 @@
 
     <!-- Footer -->
     <footer>
-      <p>&copy; 2026 Ali Sakour. Hosted on GitHub Pages.</p>
+      <p>&copy; 2026 Ali Sakour (علي صقور). Hosted on GitHub Pages.</p>
     </footer>
 
   </div>
   <script>
     window.addEventListener('DOMContentLoaded', () => {
-      // 1. تدفق توكنات الـ Modern Transformer
       const modernTokens = ['[Context]', '[Embed]', '[Attn]', '[Latent]'];
       const container = document.getElementById('nlp-tokens');
       
