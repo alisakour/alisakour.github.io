@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags for Arabic Google Indexing -->
+  <title>علي صقور | باحث في الذكاء الاصطناعي والتعلّم العميق</title>
+  <meta name="description" content="الموقع الأكاديمي الرسمي للباحث علي صقور (Ali Sakour)، باحث في الذكاء الاصطناعي والتعلّم العميق وضغط النماذج والتكميم الثلاثي دون بيانات والشبكات الخلوية العصبية ومعالجة اللغة الطبيعية، جامعة اللاذقية (تشرين)، قائد فريق AlphaNet الفائز بهاكاثون MOVE.">
+  <meta name="keywords" content="علي صقور, علي حسين صقور, Ali Sakour, باحث ذكاء اصطناعي, التعلم العميق, ضغط النماذج, التكميم الثلاثي, جامعة اللاذقية, جامعة تشرين, هاكاثون موف, هاكاثون MOVE, AlphaNet, S-DPQ, NeurIPS 2026">
+  <meta name="author" content="علي صقور (Ali Sakour)">
+
+  <!-- Canonical & Multilingual Hreflang Tags -->
+  <link rel="canonical" href="https://alisakour.github.io/ar.html">
+  <link rel="alternate" hreflang="ar" href="https://alisakour.github.io/ar.html">
+  <link rel="alternate" hreflang="en" href="https://alisakour.github.io/">
+  <link rel="alternate" hreflang="x-default" href="https://alisakour.github.io/">
+
+  <!-- OpenGraph Meta Tags for Social Media Sharing -->
+  <meta property="og:title" content="علي صقور | باحث في الذكاء الاصطناعي والتعلّم العميق">
+  <meta property="og:description" content="السيرة والأبحاث والإنجازات الأكاديمية للباحث علي صقور — جامعة اللاذقية (تشرين). أبحاث في كفاءة نماذج التعلم العميق والتكميم دون بيانات وهاكاثون MOVE.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alisakour.github.io/ar.html">
+  <meta property="og:locale" content="ar_SY">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Structured Data (Same @id to merge Arabic & English entity) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://alisakour.github.io/#person",
+    "name": "علي صقور",
+    "alternateName": ["Ali Sakour", "علي حسين صقور"],
+    "jobTitle": "باحث في الذكاء الاصطناعي والتعلّم العميق",
+    "inLanguage": "ar",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "جامعة اللاذقية (تشرين)"
+    },
+    "award": "المركز الأول في هاكاثون MOVE: الثقة في التعاقد الرقمي (2026)",
+    "url": "https://alisakour.github.io/ar.html",
+    "sameAs": [
+      "https://github.com/alisakour",
+      "https://openreview.net/profile?id=~Ali_Sakour1",
+      "https://orcid.org/0009-0000-1627-1356"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-color: #fafbfc;
+      --card-bg: #ffffff;
+      --text-main: #1f2937;
+      --text-muted: #4b5563;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border-color: #e5e7eb;
+      --code-bg: #f3f4f6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.8;
+      padding: 24px 20px 40px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Top Language Switcher Bar */
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 24px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 999px;
+      padding: 3px;
+      font-size: 0.82rem;
+    }
+
+    .lang-switch span,
+    .lang-switch a {
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .lang-switch .lang-active {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lang-switch a {
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .lang-switch a:hover {
+      color: var(--accent);
+      background-color: #eff6ff;
+    }
+
+    /* Header Profile Section */
+    .profile-section {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 32px;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    /* شريط النواة البحثية */
+    .academic-kernel {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-right: 3px solid var(--accent);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      margin-bottom: 20px;
+      color: #334155;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .kernel-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kernel-label {
+      color: #64748b;
+      font-weight: 500;
+      font-size: 0.75rem;
+    }
+
+    .kernel-divider {
+      color: #cbd5e1;
+      font-weight: 300;
+    }
+
+    .token-chip {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #1e293b;
+      font-size: 0.75rem;
+      font-weight: 500;
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(2px);
+      animation: tokenFadeIn 0.25s forwards cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes tokenFadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .vector-box {
+      color: #2563eb;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .vector-box.quantized {
+      color: #059669;
+      font-weight: 600;
+    }
+
+    @media (min-width: 680px) {
+      .profile-section {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .profile-text {
+      flex: 1;
+    }
+
+    .profile-title {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .profile-alt-name {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: #6b7280;
+    }
+
+    .profile-subtitle {
+      font-size: 1.12rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .profile-institution {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .profile-photo-wrapper {
+      flex-shrink: 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .profile-photo {
+      width: 215px;                
+      height: 215px;
+      border-radius: 28px;          
+      object-fit: cover;
+      object-position: center top;   
+      padding: 4px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 
+        0 10px 25px -5px rgba(15, 23, 42, 0.08),
+        0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+    }
+
+    .profile-photo:hover {
+      transform: translateY(-4px);
+      box-shadow: 
+        0 20px 30px -10px rgba(37, 99, 235, 0.12),
+        0 10px 15px -5px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Links & Buttons */
+    .links-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-main);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-link:hover {
+      background-color: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2.section-heading {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #111827;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bio-text {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      text-align: justify;
+    }
+
+    /* Tags / Research Pills */
+    .tags-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      background-color: #eff6ff;
+      color: var(--accent);
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      border: 1px solid #dbeafe;
+    }
+
+    /* Publication Cards */
+    .pub-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 20px;
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pub-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .pub-title {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #0f172a;
+      margin-bottom: 6px;
+      line-height: 1.5;
+    }
+
+    .pub-title-en {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      text-align: left;
+      unicode-bidi: isolate;
+      display: block;
+    }
+
+    .pub-authors {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .pub-authors strong {
+      color: var(--text-main);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .pub-venue {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #059669;
+      margin-bottom: 12px;
+    }
+
+    .pub-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    /* Honors & Awards Cards */
+    .award-card {
+      border-right: 3px solid #d97706;
+    }
+
+    .award-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .award-header .pub-title {
+      margin-bottom: 0;
+    }
+
+    .award-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #b45309;
+      background-color: #fffbeb;
+      border: 1px solid #fde68a;
+      white-space: nowrap;
+    }
+
+    .award-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .award-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .pub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .action-btn {
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      background-color: var(--bg-color);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s;
+    }
+
+    .action-btn:hover {
+      background-color: #e5e7eb;
+    }
+
+    /* BibTeX Accordion */
+    details.bibtex-details {
+      margin-top: 12px;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--accent);
+      user-select: none;
+      list-style: none;
+    }
+
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    pre.bibtex-code {
+      margin-top: 8px;
+      padding: 14px;
+      background-color: var(--code-bg);
+      border-radius: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      overflow-x: auto;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding-top: 24px;
+      margin-top: 60px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Language Switcher -->
+    <nav class="top-bar" aria-label="تبديل اللغة">
+      <div class="lang-switch">
+        <span class="lang-active" aria-current="page">العربية</span>
+        <a href="index.html" hreflang="en" lang="en">EN</a>
+      </div>
+    </nav>
+
+    <!-- Header / About Section -->
+    <header class="profile-section">
+      <div class="profile-text">
+        <h1 class="profile-title">
+          علي صقور
+          <span class="profile-alt-name" lang="en" dir="ltr">Ali Sakour</span>
+        </h1>
+        <div class="profile-subtitle">باحث في الذكاء الاصطناعي والتعلّم العميق</div>
+
+        <div class="academic-kernel" id="kernel">
+          <div class="kernel-item">
+            <span class="kernel-label"><i class="fa-solid fa-brain"></i> Modern NLP:</span>
+            <span id="nlp-tokens" class="tokens-box"></span>
+          </div>
+
+          <span class="kernel-divider">/</span>
+
+          <div class="kernel-item">
+            <span class="kernel-label"><i class="fa-solid fa-microchip"></i> Ternary PTQ:</span>
+            <span id="quant-vector" class="vector-box">W ∈ ℝ : [0.82, -0.47, 0.04, -0.76]</span>
+          </div>
+        </div>
+
+        <div class="profile-institution">
+          <i class="fa-solid fa-graduation-cap"></i> قسم هندسة الحاسبات والتحكم الآلي<br>
+          كلية الهندسة الميكانيكية والكهربائية · <strong>جامعة اللاذقية (تشرين)</strong>
+        </div>
+
+        <p class="bio-text">
+          أنا <strong>علي صقور</strong>، باحث في الذكاء الاصطناعي أركّز على كفاءة نماذج التعلّم العميق، والتشكّل العصبي الذاتي، وتعلّم التمثيلات. تتمحور أبحاثي حول تطوير تقنيات التكميم فائق الانخفاض (مثل التكميم دون 4 بت والتكميم الثلاثي دون بيانات <span class="ltr">Data-Free Ternary PTQ</span>) مع الحفاظ على البنية الهندسية للأوزان، ودراسة البنى الحسابية الناشئة عبر الخلايا الآلية العصبية الشرطية (<span class="ltr">c-NCAs</span>)، وتحسين الدلالات التوزيعية في معالجة اللغة الطبيعية عبر آليات التجميع القائم على الانتباه.
+        </p>
+
+        <!-- Social & Academic Badges -->
+        <div class="links-bar">
+          <a href="mailto:alisakour78@gmail.com" class="btn-link"><i class="fa-solid fa-envelope"></i> البريد الإلكتروني</a>
+          <a href="https://github.com/alisakour" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://arxiv.org/search/cs?searchtype=author&query=Sakour,+A" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-book-open"></i> arXiv</a>
+          <a href="https://openreview.net/profile?id=~Ali_Sakour1" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-feather-pointed"></i> OpenReview</a>
+          <a href="https://orcid.org/0009-0000-1627-1356" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-brands fa-orcid"></i> ORCID</a>
+        </div>
+      </div>
+
+      <!-- Profile Avatar -->
+      <div class="profile-photo-wrapper">
+        <img src="avatar.jpg" alt="علي صقور — Ali Sakour" class="profile-photo" onerror="this.src='https://ui-avatars.com/api/?name=Ali+Sakour&size=200&background=2563eb&color=fff&bold=true'">
+      </div>
+    </header>
+
+    <!-- Research Interests -->
+    <section>
+      <h2 class="section-heading"><i class="fa-solid fa-compass"></i> الاهتمامات البحثية</h2>
+      <div class="tags-container">
+        <span class="tag"><i class="fa-solid fa-microchip"></i> تكميم النماذج والتكميم بعد التدريب (PTQ)</span>
+        <span class="tag"><i class="fa-solid fa-compress"></i> الأوزان الثلاثية دون بيانات</span>
+        <span class="tag"><i class="fa-solid fa-dna"></i> الخلايا الآلية العصبية (NCAs)</span>
+        <span class="tag"><i class="fa-solid fa-shapes"></i> التشكّل الذاتي والتنظيم الذاتي</span>
+        <span class="tag"><i class="fa-solid fa-brain"></i> محاذاة التمثيلات العصبية</span>
+        <span class="tag"><i class="fa-solid fa-language"></i> الدلالات التوزيعية ومعالجة اللغة الطبيعية</span>
+      </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section>
+      <h2 class="section-heading"><i class="fa-solid fa-scroll"></i> الأبحاث والمنشورات العلمية</h2>
+
+      <!-- Paper 1: S-DPQ -->
+      <article class="pub-card">
+        <h3 class="pub-title pub-title-en" lang="en">S-DPQ: Block-Level Angular and Norm Matching for Data-Free Ternary Quantization</h3>
+        <div class="pub-authors">
+          <strong>علي صقور</strong> (<span class="ltr">Ali Sakour</span>)
+        </div>
+        <div class="pub-venue">
+          <i class="fa-solid fa-award"></i> ورشة عمل <span class="ltr">NeurIPS 2026 — Foundations of Efficient Deep Learning (AXIOM)</span>
+        </div>
+        <p class="pub-desc">
+          قدّمت البحث طريقة التكميم الحافظ للاتجاه والمكان (<span class="ltr">S-DPQ</span>)، وهي تقنية تكميم ثلاثي دون بيانات تعتمد على مواءمة هندسة كتل الأوزان عبر الجمع بين تشابه جيب التمام ومطابقة معيار فروبينيوس، مدعومةً بحماية القنوات الحرجة في نماذج المحوّلات (<span class="ltr">Transformers</span>).
+        </p>
+        <div class="pub-actions">
+          <a href="https://neurips.cc/virtual/2026/loc/paris/156930" target="_blank" rel="noopener noreferrer" class="action-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> صفحة <span class="ltr">NeurIPS 2026</span>
+          </a>
+          <a href="https://github.com/alisakour/S-DPQ" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-brands fa-github"></i> الكود البرمجي</a>
+        </div>
+        <details class="bibtex-details">
+          <summary><i class="fa-solid fa-quote-left"></i> صيغة الاستشهاد (<span class="ltr">BibTeX</span>)</summary>
+          <pre class="bibtex-code">@inproceedings{sakour2026sdpq,
+  title={S-DPQ: Block-Level Angular and Norm Matching for Data-Free Ternary Quantization},
+  author={Sakour, Ali},
+  booktitle={NeurIPS Workshop on Foundations of Efficient Deep Learning (AXIOM)},
+  year={2026}
+}</pre>
+        </details>
+      </article>
+
+      <!-- Paper 2: Conditional Morphogenesis (NCA) -->
+      <article class="pub-card">
+        <h3 class="pub-title pub-title-en" lang="en">Conditional Morphogenesis: Emergent Generation of Structural Digits via Neural Cellular Automata</h3>
+        <div class="pub-authors">
+          <strong>علي صقور</strong> (<span class="ltr">Ali Sakour</span>)
+        </div>
+        <div class="pub-venue">
+          <i class="fa-regular fa-newspaper"></i> مسودة بحثية على <span class="ltr">arXiv (arXiv:2512.08360 [cs.NE, cs.AI, cs.CV])</span>
+        </div>
+        <p class="pub-desc">
+          يقترح البحث إطار عمل للخلايا الآلية العصبية الشرطية (<span class="ltr">c-NCA</span>) يوضّح تشكّل الأرقام البنيوية انطلاقاً من بذرة موضعية واحدة، جامعاً بين التنظيم الذاتي المستوحى بيولوجياً والنمذجة التوليدية البنيوية المتقطعة.
+        </p>
+        <div class="pub-actions">
+          <a href="https://arxiv.org/abs/2512.08360" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-solid fa-file-pdf"></i> ورقة <span class="ltr">arXiv</span></a>
+          <a href="https://github.com/alisakour/Conditional-NCA-Digits" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-brands fa-github"></i> الكود البرمجي</a>
+        </div>
+        <details class="bibtex-details">
+          <summary><i class="fa-solid fa-quote-left"></i> صيغة الاستشهاد (<span class="ltr">BibTeX</span>)</summary>
+          <pre class="bibtex-code">@article{sakour2025conditional,
+  title={Conditional Morphogenesis: Emergent Generation of Structural Digits via Neural Cellular Automata},
+  author={Sakour, Ali},
+  journal={arXiv preprint arXiv:2512.08360},
+  year={2025}
+}</pre>
+        </details>
+      </article>
+
+      <!-- Paper 3: HAL Attention Pooling -->
+      <article class="pub-card">
+        <h3 class="pub-title pub-title-en" lang="en">Enhancing Hyperspace Analogue to Language (HAL) Representations via Attention-Based Pooling for Text Classification</h3>
+        <div class="pub-authors">
+          <strong>علي صقور</strong> (<span class="ltr">Ali Sakour</span>)، ذوالفقار صقور (<span class="ltr">Zoalfekar Sakour</span>)
+        </div>
+        <div class="pub-venue">
+          <i class="fa-regular fa-newspaper"></i> مسودة بحثية على <span class="ltr">arXiv (arXiv:2603.20149 [cs.CL, cs.AI])</span>
+        </div>
+        <p class="pub-desc">
+          يعزّز هذا العمل تمثيلات التواجد المشترك عالية الأبعاد في نموذج <span class="ltr">HAL</span> باستخدام تحليل القيم المفردة المبتور (<span class="ltr">Truncated SVD</span>) وآلية تجميع تجمّعي قائمة على الانتباه وقابلة للتعلّم ومضبوطة بالحرارة، محققاً تحسّناً واضحاً في تصنيف المشاعر وقابلية التفسير مقارنةً بالتجميع المتوسط التقليدي.
+        </p>
+        <div class="pub-actions">
+          <a href="https://arxiv.org/abs/2603.20149" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-solid fa-file-pdf"></i> ورقة <span class="ltr">arXiv</span></a>
+          <a href="https://github.com/alisakour/HAL-Attention-Pooling" target="_blank" rel="noopener noreferrer" class="action-btn"><i class="fa-brands fa-github"></i> الكود البرمجي</a>
+        </div>
+        <details class="bibtex-details">
+          <summary><i class="fa-solid fa-quote-left"></i> صيغة الاستشهاد (<span class="ltr">BibTeX</span>)</summary>
+          <pre class="bibtex-code">@article{sakour2026enhancing,
+  title={Enhancing Hyperspace Analogue to Language (HAL) Representations via Attention-Based Pooling for Text Classification},
+  author={Sakour, Ali and Sakour, Zoalfekar},
+  journal={arXiv preprint arXiv:2603.20149},
+  year={2026}
+}</pre>
+        </details>
+      </article>
+
+    </section>
+
+    <!-- Honors & Awards Section -->
+    <section>
+      <h2 class="section-heading"><i class="fa-solid fa-trophy"></i> الجوائز والإنجازات</h2>
+
+      <article class="pub-card award-card">
+        <div class="award-header">
+          <h3 class="pub-title">هاكاثون <span class="ltr">MOVE</span>: الثقة في التعاقد الرقمي</h3>
+          <span class="award-badge"><i class="fa-solid fa-trophy"></i> المركز الأول</span>
+        </div>
+        <div class="award-meta">
+          <span><i class="fa-regular fa-calendar"></i> 12 كانون الأول 2026</span>
+          <span><i class="fa-solid fa-location-dot"></i> جامعة اللاذقية، سورية</span>
+          <span><i class="fa-solid fa-users"></i> فريق <span class="ltr">AlphaNet</span> (قائد الفريق)</span>
+        </div>
+        <div class="pub-authors">
+          <strong>علي صقور</strong> (قائد الفريق)، ذوالفقار صقور، سيدرا طالب، ماريا يوسف، شذى درويش · <em>إشراف: د. بلسم أحمد عيد</em>
+        </div>
+        <div class="pub-venue">
+          <i class="fa-solid fa-landmark"></i> منتدى <span class="ltr">MOVE 2</span> — تنظيم وزارة النقل السورية وبرنامج الأمم المتحدة الإنمائي (<span class="ltr">UNDP</span>)
+        </div>
+        <p class="pub-desc">
+          قيادة فريق <span class="ltr">AlphaNet</span> للفوز بالمركز الأول بين ستة فرق متأهلة في تحدي هاكاثون موف 2 المخصص لبناء خدمة رقمية موثوقة لتأجير السيارات في سورية، بما يشمل إثبات الاتفاق، وتوثيق التسليم والإرجاع حتى عند انقطاع الاتصال، والتسوية العادلة للنزاعات على الوديعة.
+        </p>
+        <div class="pub-actions">
+          <a href="https://www.move-syria.org/" target="_blank" rel="noopener noreferrer" class="action-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> موقع منتدى <span class="ltr">MOVE</span>
+          </a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 علي صقور (<span class="ltr">Ali Sakour</span>). مستضاف على <span class="ltr">GitHub Pages</span>.</p>
+    </footer>
+
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const modernTokens = ['[Context]', '[Embed]', '[Attn]', '[Latent]'];
+      const container = document.getElementById('nlp-tokens');
+      
+      modernTokens.forEach((t, i) => {
+        setTimeout(() => {
+          const span = document.createElement('span');
+          span.className = 'token-chip';
+          span.textContent = t;
+          container.appendChild(span);
+        }, i * 180);
+      });
+
+      const quantVector = document.getElementById('quant-vector');
+
+      setTimeout(() => {
+        quantVector.textContent = 'Quantizing: round(W / scale)...';
+      }, 800);
+
+      setTimeout(() => {
+        quantVector.classList.add('quantized');
+        quantVector.innerHTML = '<strong>W̄ ∈ {-1, 0, +1} : [+1, -1, 0, -1]</strong>';
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
