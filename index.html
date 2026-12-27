@@ -7,7 +7,7 @@
   <!-- SEO Meta Tags for Google Indexing -->
   <title>Ali Sakour | AI & Deep Learning Researcher</title>
   <meta name="description" content="Ali Sakour (علي صقور) is an AI researcher focusing on Model Compression, Sub-4-bit Quantization, Neural Cellular Automata, and NLP. Department of Computer & Automatic Control Engineering, Latakia University.">
-  <meta name="keywords" content="Ali Sakour,علي صقور, باحث ذكاء اصطناعي, AI Researcher, Deep Learning, Model Quantization, S-DPQ, Neural Cellular Automata, Latakia University, Tishreen University, NLP">
+  <meta name="keywords" content="Ali Sakour,علي صقور, باحث ذكاء اصطناعي, AI Researcher, Deep Learning, Model Quantization, S-DPQ, Neural Cellular Automata, Latakia University, Tishreen University, NLP, MOVE Hackathon, AlphaNet">
   <meta name="author" content="Ali Sakour">
   
   <!-- OpenGraph Meta Tags for Social Media Sharing -->
@@ -22,20 +22,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <!-- كود البيانات المنظمة للتعريف بهويتك بعدة لغات -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Ali Sakour",
-  "alternateName": "علي صقور",
-  "jobTitle": "AI & Deep Learning Researcher",
-  "affiliation": {
-    "@type": "CollegeOrUniversity",
-    "name": "Latakia University (Tishreen University)"
-  },
-  "url": "https://alisakour.github.io/"
-}
-</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ali Sakour",
+    "alternateName": "علي صقور",
+    "jobTitle": "AI & Deep Learning Researcher",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Latakia University (Tishreen University)"
+    },
+    "award": "1st Place Winner, MOVE Hackathon: Trust in Digital Contracting (2026)",
+    "url": "https://alisakour.github.io/"
+  }
+  </script>
   <style>
     
     :root {
@@ -77,73 +78,75 @@
       padding-bottom: 32px;
       border-bottom: 1px solid var(--border-color);
     }
-/* شريط النواة البحثية بتصميم أكاديمي راقٍ */
-.academic-kernel {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-left: 3px solid var(--accent);
-  padding: 8px 14px;
-  border-radius: 8px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.8rem;
-  margin-bottom: 20px;
-  color: #334155;
-}
 
-.kernel-item {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
+    /* شريط النواة البحثية بتصميم أكاديمي راقٍ */
+    .academic-kernel {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--accent);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      margin-bottom: 20px;
+      color: #334155;
+    }
 
-.kernel-label {
-  color: #64748b;
-  font-weight: 500;
-  font-size: 0.75rem;
-}
+    .kernel-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
 
-.kernel-divider {
-  color: #cbd5e1;
-  font-weight: 300;
-}
+    .kernel-label {
+      color: #64748b;
+      font-weight: 500;
+      font-size: 0.75rem;
+    }
 
-/* توكنات اللغة الحديثة */
-.token-chip {
-  background: #ffffff;
-  border: 1px solid #cbd5e1;
-  padding: 2px 6px;
-  border-radius: 4px;
-  color: #1e293b;
-  font-size: 0.75rem;
-  font-weight: 500;
-  display: inline-block;
-  opacity: 0;
-  transform: translateY(2px);
-  animation: tokenFadeIn 0.25s forwards cubic-bezier(0.16, 1, 0.3, 1);
-}
+    .kernel-divider {
+      color: #cbd5e1;
+      font-weight: 300;
+    }
 
-@keyframes tokenFadeIn {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+    /* توكنات اللغة الحديثة */
+    .token-chip {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #1e293b;
+      font-size: 0.75rem;
+      font-weight: 500;
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(2px);
+      animation: tokenFadeIn 0.25s forwards cubic-bezier(0.16, 1, 0.3, 1);
+    }
 
-/* متجه التكميم */
-.vector-box {
-  color: #2563eb;
-  font-weight: 500;
-  transition: all 0.3s ease;
-}
+    @keyframes tokenFadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
 
-.vector-box.quantized {
-  color: #059669; /* أخضر زمردي يدل على اكتمال التكميم */
-  font-weight: 600;
-}
+    /* متجه التكميم */
+    .vector-box {
+      color: #2563eb;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .vector-box.quantized {
+      color: #059669; /* أخضر زمردي يدل على اكتمال التكميم */
+      font-weight: 600;
+    }
+
     @media (min-width: 680px) {
       .profile-section {
         flex-direction: row;
@@ -177,33 +180,33 @@
       margin-bottom: 20px;
     }
 
-.profile-photo-wrapper {
-  flex-shrink: 0;
-  text-align: center;
-  position: relative;
-}
+    .profile-photo-wrapper {
+      flex-shrink: 0;
+      text-align: center;
+      position: relative;
+    }
 
-.profile-photo {
-  width: 215px;                
-  height: 215px;
-  border-radius: 28px;          
-  object-fit: cover;
-  object-position: center top;   
-  padding: 4px;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 
-    0 10px 25px -5px rgba(15, 23, 42, 0.08),
-    0 8px 10px -6px rgba(15, 23, 42, 0.04);
-  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
-}
+    .profile-photo {
+      width: 215px;                
+      height: 215px;
+      border-radius: 28px;          
+      object-fit: cover;
+      object-position: center top;   
+      padding: 4px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 
+        0 10px 25px -5px rgba(15, 23, 42, 0.08),
+        0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+    }
 
-.profile-photo:hover {
-  transform: translateY(-4px);
-  box-shadow: 
-    0 20px 30px -10px rgba(37, 99, 235, 0.12),
-    0 10px 15px -5px rgba(15, 23, 42, 0.06);
-}
+    .profile-photo:hover {
+      transform: translateY(-4px);
+      box-shadow: 
+        0 20px 30px -10px rgba(37, 99, 235, 0.12),
+        0 10px 15px -5px rgba(15, 23, 42, 0.06);
+    }
 
     /* Links & Buttons */
     .links-bar {
@@ -323,6 +326,53 @@
       margin-bottom: 16px;
     }
 
+    /* Honors & Awards Cards */
+    .award-card {
+      border-left: 3px solid #d97706;
+    }
+
+    .award-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .award-header .pub-title {
+      margin-bottom: 0;
+    }
+
+    .award-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #b45309;
+      background-color: #fffbeb;
+      border: 1px solid #fde68a;
+      white-space: nowrap;
+    }
+
+    .award-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .award-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
     .pub-actions {
       display: flex;
       flex-wrap: wrap;
@@ -400,25 +450,24 @@
         <h1 class="profile-title">Ali Sakour</h1>
         <div class="profile-subtitle">AI & Deep Learning Researcher</div>
         <div class="academic-kernel" id="kernel">
-  <!-- Modern NLP Representation -->
-  <div class="kernel-item">
-    <span class="kernel-label"><i class="fa-solid fa-brain"></i> Modern NLP:</span>
-    <span id="nlp-tokens" class="tokens-box"></span>
-  </div>
+          <!-- Modern NLP Representation -->
+          <div class="kernel-item">
+            <span class="kernel-label"><i class="fa-solid fa-brain"></i> Modern NLP:</span>
+            <span id="nlp-tokens" class="tokens-box"></span>
+          </div>
 
-  <span class="kernel-divider">/</span>
+          <span class="kernel-divider">/</span>
 
-  <!-- Sub-4-bit / Ternary PTQ -->
-  <div class="kernel-item">
-    <span class="kernel-label"><i class="fa-solid fa-microchip"></i> Ternary PTQ:</span>
-    <span id="quant-vector" class="vector-box">W ∈ ℝ : [0.82, -0.47, 0.04, -0.76]</span>
-  </div>
-</div>
+          <!-- Sub-4-bit / Ternary PTQ -->
+          <div class="kernel-item">
+            <span class="kernel-label"><i class="fa-solid fa-microchip"></i> Ternary PTQ:</span>
+            <span id="quant-vector" class="vector-box">W ∈ ℝ : [0.82, -0.47, 0.04, -0.76]</span>
+          </div>
+        </div>
         <div class="profile-institution">
           <i class="fa-solid fa-graduation-cap"></i> Dept. of Computer and Automatic Control Engineering<br>
           Faculty of Mechanical & Electrical Engineering · <strong>Latakia University (Tishreen)</strong>
         </div>
-    
 
         <p class="bio-text">
           I am an AI researcher focused on deep learning model efficiency, neural morphogenesis, and representation learning. My research centers around developing extreme ultra-low-bit model quantization (such as sub-4-bit and data-free ternary PTQ) preserving weight geometry, uncovering emergent computational structures via Neural Cellular Automata (c-NCAs), and improving distributional semantics with attentive pooling.
@@ -472,8 +521,8 @@
         </p>
         <div class="pub-actions">
           <a href="https://neurips.cc/virtual/2026/loc/paris/156930" target="_blank" class="action-btn">
-  <i class="fa-solid fa-arrow-up-right-from-square"></i> NeurIPS 2026
-</a>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> NeurIPS 2026
+          </a>
           <a href="https://github.com/alisakour/S-DPQ" target="_blank" class="action-btn"><i class="fa-brands fa-github"></i> Code</a>
         </div>
         <details class="bibtex-details">
@@ -543,39 +592,70 @@
 
     </section>
 
+    <!-- Honors & Awards Section -->
+    <section>
+      <h2 class="section-heading"><i class="fa-solid fa-trophy"></i> Honors & Awards</h2>
+
+      <article class="pub-card award-card">
+        <div class="award-header">
+          <h3 class="pub-title">MOVE Hackathon: Trust in Digital Contracting</h3>
+          <span class="award-badge"><i class="fa-solid fa-trophy"></i> 1st Place Winner</span>
+        </div>
+        <div class="award-meta">
+          <span><i class="fa-regular fa-calendar"></i> December 12, 2026</span>
+          <span><i class="fa-solid fa-location-dot"></i> Latakia University, Syria</span>
+          <span><i class="fa-solid fa-users"></i> Team AlphaNet (Team Captain)</span>
+        </div>
+        <div class="pub-authors">
+          <strong>Ali Sakour</strong> (Captain), Zoalfekar Sakour, Sidra Taleb, Maria Youssef, Shatha Darwish · <em>Supervisor: Dr. Balsam Ahmad Eid</em>
+        </div>
+        <div class="pub-venue">
+          <i class="fa-solid fa-landmark"></i> MOVE 2 Forum — Organized by the Syrian Ministry of Transport &amp; UNDP
+        </div>
+        <p class="pub-desc">
+          Led team AlphaNet to victory among six finalist teams in the MOVE 2 hackathon challenge focused on building trust in digital car rental contracting across Syria—addressing verifiable agreement signing, offline-resilient handover documentation, and fair deposit dispute resolution.
+        </p>
+        <div class="pub-actions">
+          <a href="https://www.move-syria.org/" target="_blank" rel="noopener noreferrer" class="action-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> MOVE Forum
+          </a>
+        </div>
+      </article>
+
+    </section>
+
     <!-- Footer -->
     <footer>
       <p>&copy; 2026 Ali Sakour. Hosted on GitHub Pages.</p>
     </footer>
 
   </div>
-<script>
-  window.addEventListener('DOMContentLoaded', () => {
-    // 1. تدفق توكنات الـ Modern Transformer
-    const modernTokens = ['[Context]', '[Embed]', '[Attn]', '[Latent]'];
-    const container = document.getElementById('nlp-tokens');
-    
-    modernTokens.forEach((t, i) => {
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      // 1. تدفق توكنات الـ Modern Transformer
+      const modernTokens = ['[Context]', '[Embed]', '[Attn]', '[Latent]'];
+      const container = document.getElementById('nlp-tokens');
+      
+      modernTokens.forEach((t, i) => {
+        setTimeout(() => {
+          const span = document.createElement('span');
+          span.className = 'token-chip';
+          span.textContent = t;
+          container.appendChild(span);
+        }, i * 180);
+      });
+
+      const quantVector = document.getElementById('quant-vector');
+
       setTimeout(() => {
-        const span = document.createElement('span');
-        span.className = 'token-chip';
-        span.textContent = t;
-        container.appendChild(span);
-      }, i * 180);
+        quantVector.textContent = 'Quantizing: round(W / scale)...';
+      }, 800);
+
+      setTimeout(() => {
+        quantVector.classList.add('quantized');
+        quantVector.innerHTML = '<strong>W̄ ∈ {-1, 0, +1} : [+1, -1, 0, -1]</strong>';
+      }, 1500);
     });
-
-    const quantVector = document.getElementById('quant-vector');
-
-    setTimeout(() => {
-      quantVector.textContent = 'Quantizing: round(W / scale)...';
-    }, 800);
-
-    setTimeout(() => {
-      quantVector.classList.add('quantized');
-      quantVector.innerHTML = '<strong>W̄ ∈ {-1, 0, +1} : [+1, -1, 0, -1]</strong>';
-    }, 1500);
-  });
-</script>
+  </script>
 </body>
-
 </html>
